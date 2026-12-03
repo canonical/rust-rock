@@ -53,7 +53,8 @@ parts:
       - coreutils_bins
       # we want the base-files_chisel to generate the chisel manifest, and
       # base-files_release-info  to indicate that this is a 26.10 rock
-      - base-files_chisel
+      # TODO: Uncomment once https://github.com/canonical/chisel/issues/305 is fixed
+      # - base-files_chisel
       - base-files_release-info
       # package management, to be able to install additional dependencies if needed 
       - apt_apt-get
