@@ -67,10 +67,8 @@ parts:
 
 
   deb-security-manifest:
-    plugin: nil
-    after: [rust]
-    source: https://github.com/lczyk/rocks-security-manifest
+    plugin: make
+    source: https://github.com/canonical/rocks-security-manifest
     source-type: git
-    source-branch: un-make
-    override-build: ./install_gen_manifest
+    source-tag: v0
     override-prime: gen_manifest
